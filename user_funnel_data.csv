@@ -1,0 +1,4 @@
+step_order,step_name,reached_users,conversion_from_previous,conversion_from_start,dropped_users,drop_off_rate
+1,曝光,968966,100.00,100.00,0.00,0.00
+2,加购,581663,60.03,60.03,387303.00,39.97
+3,购买,470136,80.83,48.52,111527.00,19.17
